@@ -1,0 +1,322 @@
+[
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines information retrieval with text generation by large language models. In RAG, the model first retrieves relevant documents or passages from an external knowledge source, such as a database or the web, based on the user's query. It then uses these retrieved texts as context to generate more accurate, informed, and up-to-date responses.",
+    "latency_s": 2.38
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines information retrieval with text generation by large language models. In RAG, the model first retrieves relevant documents or passages from an external knowledge source, such as a database or the web, based on the user's query. It then uses these retrieved texts as context to generate more accurate, informed, and up-to-date responses.",
+    "latency_s": 2.14
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines information retrieval with text generation by large language models. In RAG, the model first retrieves relevant documents or passages from an external knowledge source, such as a database or the web, based on the user's query. It then uses these retrieved texts as context to generate more accurate, informed, and up-to-date responses.",
+    "latency_s": 1.84
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.0,
+    "top_p": 0.8,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines information retrieval with text generation by large language models. In RAG, the model first retrieves relevant documents or passages from an external knowledge source, such as a database or the web, based on the user's query. It then uses these retrieved texts as context to generate more accurate, informed, and up-to-date responses.",
+    "latency_s": 2.26
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.3,
+    "top_p": 1.0,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines information retrieval with text generation to improve the accuracy and relevance of language model outputs. In RAG, the model first retrieves relevant documents or passages from an external knowledge source based on a user query, and then uses these retrieved texts as context to generate a more informed and precise response. This method helps language models provide up-to-date and factually grounded answers, especially when their own training data may be outdated or incomplete.",
+    "latency_s": 2.04
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.3,
+    "top_p": 0.95,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines information retrieval with text generation to improve the accuracy and relevance of AI-generated responses. In RAG, a model first retrieves relevant documents or passages from a large knowledge base and then uses these retrieved texts as context to generate more informed and factual answers. This method helps language models provide up-to-date and specific information, even if it was not present in their original training data.",
+    "latency_s": 2.15
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.3,
+    "top_p": 0.9,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines information retrieval with text generation to produce more accurate and up-to-date responses. In RAG, a model first retrieves relevant documents or passages from a large external database based on the user's query, and then uses these retrieved texts as context to generate a final answer. This method allows language models to access and incorporate external knowledge beyond their training data, improving factual accuracy and relevance.",
+    "latency_s": 2.15
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.3,
+    "top_p": 0.8,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines information retrieval with text generation by large language models. In RAG, the model first retrieves relevant documents or passages from an external knowledge source, such as a database or the web, based on the user's query. It then uses these retrieved texts as context to generate more accurate and informed responses, improving factual accuracy and grounding.",
+    "latency_s": 1.69
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a technique that combines traditional retrieval methods with generative AI models to improve the accuracy and relevance of responses. In RAG, the system first retrieves relevant documents or information from a large database based on the user's query, then feeds this context into a generative model (like a large language model) to produce a more informed and precise answer. This approach helps overcome limitations of generative models by grounding their outputs in up-to-date, factual information from external sources.",
+    "latency_s": 1.9
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines large language models with an external knowledge retrieval system. When given a query, the model first retrieves relevant documents or information from a database or corpus, then uses this retrieved content to generate more accurate and informed responses. This method improves factual accuracy and enables the model to provide up-to-date information beyond its original training data.",
+    "latency_s": 2.15
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach in natural language processing that combines information retrieval with text generation. It works by first retrieving relevant documents or passages from a large external knowledge base based on a user query, then using a language model to generate a response grounded in the retrieved information. This enables more accurate, up-to-date, and contextually rich answers compared to generation from the model alone.",
+    "latency_s": 1.64
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a technique that combines information retrieval with text generation to improve the quality and accuracy of language model outputs. In RAG, a model first retrieves relevant documents or passages from an external knowledge source (like a database or the web) based on a user's query. Then, it uses these retrieved texts as context to generate more informed, accurate, and up-to-date responses.",
+    "latency_s": 2.26
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines information retrieval techniques with generative models like large language models (LLMs). During question answering, RAG first retrieves relevant documents or knowledge from an external source (such as a database or search engine) and then uses this information to help generate more accurate and context-rich responses. This method improves the factual accuracy and grounding of the model\u2019s outputs by supplying recent or domain-specific knowledge that may not be stored in the model\u2019s parameters.",
+    "latency_s": 2.02
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a technique that combines information retrieval with generative models to produce more accurate and up-to-date responses. When given a query, the system first retrieves relevant documents or passages from a large external knowledge source. The generative model then uses these retrieved documents as context to generate a more informed and contextually grounded answer.",
+    "latency_s": 1.96
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 1.0,
+    "top_p": 0.9,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach in natural language processing where a language model retrieves relevant information from an external database or knowledge source before generating a response. This process combines the strengths of search-based retrieval (to access up-to-date or specialized information) with the generative abilities of large language models. As a result, RAG systems can produce more accurate, contextually relevant, and informative answers than models relying solely on their pre-trained knowledge.",
+    "latency_s": 2.24
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 1.0,
+    "top_p": 0.8,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an AI technique that combines information retrieval with text generation to improve the accuracy and relevance of responses. In RAG, a model first retrieves relevant documents or data from an external source, such as a database or knowledge base, and then uses this information to generate more informed and contextually accurate answers. This approach helps overcome limitations of language models that rely solely on their internal knowledge, enabling them to provide up-to-date and factually correct information.",
+    "latency_s": 2.58
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 1.5,
+    "top_p": 1.0,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a technique in natural language processing that enhances AI-generated responses by combining a retrieval system with a language model. First, the system retrieves relevant documents or data from an external knowledge base based on the user's query. Then, the language model generates an informed answer by conditioning on both the query and the retrieved information, leading to more accurate and up-to-date responses.",
+    "latency_s": 2.13
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 1.5,
+    "top_p": 0.95,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an AI technique that combines information retrieval with text generation. In this approach, a model first retrieves relevant documents or data from an external source, and then generates responses using both the retrieved information and its own understanding. This method improves accuracy and factuality in generated outputs, making them more reliable and informative.",
+    "latency_s": 2.25
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 1.5,
+    "top_p": 0.9,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an AI approach that combines information retrieval with text generation. When asked a question, a RAG model first retrieves relevant documents or passages from a large database, and then uses this external information to generate a more accurate and context-aware response. This allows RAG models to produce answers that are more factual, up-to-date, and grounded in real data compared to generation based solely on their training data.",
+    "latency_s": 2.05
+  },
+  {
+    "model": "gpt-4.1",
+    "temperature": 1.5,
+    "top_p": 0.8,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines information retrieval with text generation to improve the accuracy and relevance of language model outputs. In RAG, the model first retrieves relevant documents or passages from an external knowledge base based on the input query. It then uses these retrieved texts as additional context to generate more informed and up-to-date responses.",
+    "latency_s": 1.84
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that augments a generative language model with a retrieval step: a retriever (often embedding-based vector search) fetches relevant documents or passages from an external knowledge base and the generator conditions on those retrieved texts when producing an answer. Grounding generation in retrieved evidence improves factuality, lets the system access much more and more up-to-date information than the model\u2019s parameters alone, and enables returning citations or source snippets. Its quality depends on the retrieval and integration pipeline (e.g., chunking, reranking, prompt design), and if retrieval fails the generator can still hallucinate, so verification, filtering, and provenance are important.",
+    "latency_s": 4.7
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a hybrid approach where a generative language model is combined with an external retrieval system that fetches relevant documents or passages at inference time. The retrieved text is used as context for the generator so it can produce answers grounded in up-to-date or domain-specific sources, improving factuality and allowing citation of evidence. RAG reduces hallucinations and extends knowledge beyond the model\u2019s training data, but its quality depends on the retriever\u2019s relevance, indexing coverage, and system latency.",
+    "latency_s": 2.47
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.0,
+    "top_p": 0.9,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a method that combines a retrieval system with a generative language model so the model conditions its output on relevant external documents instead of relying only on its internal parameters. A retriever fetches passages or documents from a corpus or knowledge base and the generator uses those retrieved contexts (by concatenation or fusion in the decoder) to produce a grounded, often more factual response. RAG enables up-to-date, scalable knowledge access and typically reduces hallucinations compared with generation from parameters alone.",
+    "latency_s": 4.5
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.0,
+    "top_p": 0.8,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines a retrieval system with a generative model so the generator can ground its output in external, relevant documents. A RAG system first searches a large knowledge source (e.g., a document store or vector database) for passages related to the query, then conditions the language model on those retrieved passages to produce its answer. This reduces hallucinations, lets models access up-to-date or domain-specific information without retraining, and improves factual accuracy.",
+    "latency_s": 2.87
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.3,
+    "top_p": 1.0,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a method that improves a generative model by first retrieving relevant external documents or passages and then conditioning the generation on those retrieved pieces of evidence. In practice a retriever (sparse or dense/vector-based) picks a small set of context items for the user query, and a generator (LLM) produces the answer using the query plus retrieved context, often with reranking or iterative refinement. RAG boosts factuality and up-to-dateness, helps ground outputs to sources and reduce hallucinations, and is commonly used for question answering, summarization, and other knowledge-intensive tasks.",
+    "latency_s": 3.89
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.3,
+    "top_p": 0.95,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines a retrieval component with a generative language model so the model conditions its output on relevant external documents or knowledge instead of relying only on its parametric memory. In practice, a retriever (e.g., vector embeddings or lexical search like BM25) finds relevant passages from a corpus which are then passed to the generator\u2014by concatenation, attention fusion, or end-to-end training\u2014to produce grounded responses. This yields more factual and up-to-date outputs and better controllability, though it depends on retrieval quality and adds latency and engineering complexity (and can still hallucinate if retrieval fails).",
+    "latency_s": 3.99
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.3,
+    "top_p": 0.9,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines a retrieval system with a generative language model so the model conditions its output on relevant external documents instead of relying only on its internal parameters. At query time the system retrieves passages or items from a knowledge source (for example a text corpus, database, or search index), encodes them, and feeds them into the generator which synthesizes a grounded answer using the retrieved context. This improves factuality and enables up-to-date or domain-specific responses, but its quality depends heavily on retrieval accuracy, latency, and how well the generator integrates the evidence.",
+    "latency_s": 3.5
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.3,
+    "top_p": 0.8,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a method that pairs a retrieval system with a generative language model so the model conditions its outputs on relevant external documents rather than only its internal parameters. A retriever (sparse or dense) fetches pertinent passages from a knowledge base and the generator uses those passages as context to produce more accurate, fact-based responses. This reduces hallucinations, enables up-to-date and domain-specific answers, and is commonly used for question answering, summarization, and enterprise search.",
+    "latency_s": 3.19
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.7,
+    "top_p": 1.0,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that augments a generative language model with an external retrieval component so the model conditions its responses on relevant documents or knowledge snippets fetched from a corpus. In practice, a retriever (e.g., dense vector search or sparse methods like BM25) finds top-k passages which are then passed into the generator (typically by concatenation or attention) so the model grounds its output in retrieved evidence. This improves factuality, reduces hallucinations, and lets systems use up-to-date or large-domain knowledge for tasks like question answering, customer support, and summarization.",
+    "latency_s": 3.6
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines a generative language model with an external retrieval component that finds relevant documents or passages. At query time, the system retrieves relevant text from a knowledge base, encodes it, and conditions the generator on those retrieved chunks to produce its response. This improves factuality and access to up-to-date or domain-specific information, reducing hallucinations compared with generation from parametric memory alone.",
+    "latency_s": 3.13
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that augments a generative model with a retrieval step: given a user query, the system searches an external corpus for relevant documents or passages and supplies those as context to the generator. The generator conditions on the retrieved evidence to produce a grounded response (often using strategies like retrieve-then-generate or retrieve-and-refine), which helps the model cite or rely on concrete sources. This improves factuality, keeps output up-to-date without retraining the base model, and makes responses more scalable and interpretable.",
+    "latency_s": 2.59
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a method that combines a retrieval system with a generative language model so the model grounds its answers in external documents rather than relying solely on its internal parameters. Given a user query, the system first fetches relevant passages from a database or search index and then conditions the generative model on those retrieved passages to produce a synthesized, context-aware response. This approach improves factuality and scalability, allows use of up-to-date or domain-specific information, and reduces hallucinations compared with generation from the model alone.",
+    "latency_s": 2.7
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a technique that combines a retrieval component that fetches relevant documents or passages from external sources with a generative language model that conditions its output on those retrieved texts. By grounding generation in retrieved evidence, RAG produces more accurate, up-to-date, and contextually relevant responses while reducing hallucinations compared with a purely closed-book model. Its effectiveness depends on retrieval quality and relevance, and systems often use reranking, chunking, and source attribution to improve faithfulness and traceability.",
+    "latency_s": 3.31
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a method that combines a retrieval system with a generative model: the retriever finds relevant documents from an external knowledge source and the generator conditions on those documents to produce responses. By grounding generation in retrieved evidence, RAG improves factual accuracy, reduces hallucinations, and enables access to up-to-date or domain-specific information without storing everything in model weights. Implementations vary (e.g., retrieve-then-generate, fusion-in-decoder, or concatenating retrieved chunks), but all share the core idea of augmenting generation with retrieved context.",
+    "latency_s": 3.23
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 1.0,
+    "top_p": 0.9,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines a retrieval system with a generative model so the generator conditions its outputs on relevant documents or passages fetched from an external knowledge store. In practice, a query is used to retrieve top-k passages (from a vector store, search index, or knowledge base), which are then fed into the generative model either by concatenation or more advanced fusion methods to produce grounded answers. This improves factuality and up-to-dateness compared with standalone generative models, while adding dependency on retrieval quality and retrieval latency.",
+    "latency_s": 2.71
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 1.0,
+    "top_p": 0.8,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines an information retrieval system with a generative language model so the model can fetch and use external documents when producing answers. The pipeline typically embeds the query, uses vector or keyword search to retrieve relevant passages from a knowledge store, then conditions the generator on those retrieved snippets to produce a grounded response. This improves factuality and up-to-dateness, reduces hallucinations by grounding outputs in source text, and lets you update knowledge without retraining the model.",
+    "latency_s": 3.61
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 1.5,
+    "top_p": 1.0,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a method that combines a retrieval component with a generative language model: it first searches an external corpus for relevant documents or passages and then conditions the generator on those retrieved pieces to produce an answer. By grounding generation in retrieved source material, RAG improves factuality, enables access to up-to-date or domain-specific knowledge, and lets smaller models perform tasks that would otherwise require larger parameter counts. Its effectiveness depends on retrieval accuracy, indexing and relevance scoring, and it still requires citation and safety strategies to avoid propagating incorrect or harmful information.",
+    "latency_s": 4.41
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 1.5,
+    "top_p": 0.95,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a technique that combines a retrieval system with a generative model so the model can condition its answers on relevant external documents instead of relying only on its internal parameters. On a query the retriever (e.g., dense vector or sparse search) fetches top-k passages from a knowledge base, which are then provided as context to the generator that composes a grounded response (often by concatenation or attention-based conditioning). RAG improves factuality, domain coverage, and up-to-dateness and enables citation of sources, but its quality hinges on retrieval accuracy and careful integration to avoid propagating irrelevant or contradictory passages that can still cause hallucinations.",
+    "latency_s": 4.58
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 1.5,
+    "top_p": 0.9,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is an approach that combines a retrieval component with a generative language model so the model conditions its outputs on relevant external documents or data. At inference time the system retrieves pertinent passages (often via vector similarity or search) and the generator uses those passages as context to produce answers, which improves factual accuracy and lets the model access up-to-date or domain-specific knowledge. RAG is used for tasks like question answering, summarization, and knowledge-grounded dialogue and can be implemented with various retrieval backends and fusion strategies.",
+    "latency_s": 3.84
+  },
+  {
+    "model": "gpt-5-mini",
+    "temperature": 1.5,
+    "top_p": 0.8,
+    "run": 1,
+    "response": "Retrieval-augmented generation (RAG) is a technique that combines a retrieval component with a generative model so the generator conditions its output on relevant documents or passages fetched from a large external corpus. A retriever first finds and ranks candidate documents, and then the generator uses those retrieved texts as context (often via concatenation or attention) to produce a grounded answer\u2014sometimes with iterative retrieval and refinement. This improves factual accuracy and up-to-dateness, reduces hallucinations, and lets models leverage much larger knowledge sources without storing everything in their weights.",
+    "latency_s": 2.61
+  }
+]

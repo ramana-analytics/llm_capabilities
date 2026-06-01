@@ -1,0 +1,56 @@
+[
+  {
+    "n_evaluated": 50,
+    "n_skipped": 0,
+    "metrics": {
+      "exact_match": 0.06,
+      "f1_token_overlap": 0.5451,
+      "bleu1": 0.3976,
+      "bleu2": 0.3334,
+      "bleu4": 0.2433,
+      "meteor": 0.5454,
+      "rouge1": 0.56,
+      "rouge2": 0.4127,
+      "rouge_l": 0.5054,
+      "bertscore_f1": 0.8663,
+      "refusal_rate": 0.1,
+      "avg_response_words": 25.7
+    },
+    "latency": {
+      "mean_s": 1.501,
+      "median_s": 1.445,
+      "p95_s": 2.041,
+      "p99_s": 2.311
+    },
+    "file": "results/run_20260531_143022_gpt-4-1_t0.0.json",
+    "model": "gpt-4.1",
+    "temperature": 0.0
+  },
+  {
+    "n_evaluated": 50,
+    "n_skipped": 0,
+    "metrics": {
+      "exact_match": 0.0,
+      "f1_token_overlap": 0.3936,
+      "bleu1": 0.1993,
+      "bleu2": 0.1508,
+      "bleu4": 0.0894,
+      "meteor": 0.4265,
+      "rouge1": 0.4051,
+      "rouge2": 0.2659,
+      "rouge_l": 0.3644,
+      "bertscore_f1": 0.8197,
+      "refusal_rate": 0.08,
+      "avg_response_words": 48.1
+    },
+    "latency": {
+      "mean_s": 1.402,
+      "median_s": 1.235,
+      "p95_s": 2.117,
+      "p99_s": 2.489
+    },
+    "file": "results/run_20260531_143022_claude-haiku-4-5_t0.0.json",
+    "model": "claude-haiku-4.5",
+    "temperature": 0.0
+  }
+]

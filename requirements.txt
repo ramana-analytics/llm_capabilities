@@ -1,0 +1,9 @@
+openai>=1.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+matplotlib>=3.7.0
+datasets>=2.19.0
+rouge-score>=0.1.2
+bert-score>=0.3.13
+nltk>=3.8.0
+tqdm>=4.67.3

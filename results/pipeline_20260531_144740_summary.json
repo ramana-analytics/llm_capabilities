@@ -1,0 +1,56 @@
+[
+  {
+    "n_evaluated": 50,
+    "n_skipped": 0,
+    "metrics": {
+      "exact_match": 0.06,
+      "f1_token_overlap": 0.5431,
+      "bleu1": 0.3952,
+      "bleu2": 0.3305,
+      "bleu4": 0.2392,
+      "meteor": 0.5461,
+      "rouge1": 0.5579,
+      "rouge2": 0.4102,
+      "rouge_l": 0.5023,
+      "bertscore_f1": 0.8661,
+      "refusal_rate": 0.06,
+      "avg_response_words": 25.2
+    },
+    "latency": {
+      "mean_s": 1.557,
+      "median_s": 1.455,
+      "p95_s": 2.32,
+      "p99_s": 2.571
+    },
+    "file": "results/run_20260531_144740_gpt-4-1_t0.0.json",
+    "model": "gpt-4.1",
+    "temperature": 0.0
+  },
+  {
+    "n_evaluated": 50,
+    "n_skipped": 0,
+    "metrics": {
+      "exact_match": 0.0,
+      "f1_token_overlap": 0.4492,
+      "bleu1": 0.2572,
+      "bleu2": 0.1905,
+      "bleu4": 0.1188,
+      "meteor": 0.3785,
+      "rouge1": 0.4626,
+      "rouge2": 0.2881,
+      "rouge_l": 0.4097,
+      "bertscore_f1": 0.8402,
+      "refusal_rate": 0.02,
+      "avg_response_words": 26.2
+    },
+    "latency": {
+      "mean_s": 2.798,
+      "median_s": 2.585,
+      "p95_s": 4.368,
+      "p99_s": 4.984
+    },
+    "file": "results/run_20260531_144740_gpt-5-mini_t0.0.json",
+    "model": "gpt-5-mini",
+    "temperature": 0.0
+  }
+]

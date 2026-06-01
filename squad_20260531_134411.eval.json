@@ -1,0 +1,419 @@
+{
+  "file": "squad_20260531_134411.json",
+  "n_evaluated": 50,
+  "n_skipped": 0,
+  "metrics": {
+    "exact_match": 0.06,
+    "f1_token_overlap": 0.545,
+    "rouge_l": 0.5049,
+    "bertscore_f1": 0.8661
+  },
+  "latency": {
+    "mean_s": 1.517,
+    "median_s": 1.43,
+    "p95_s": 2.208,
+    "p99_s": 2.402
+  },
+  "per_sample": [
+    {
+      "query_id": 0,
+      "query": ". what is a corporation?",
+      "em": 0.0,
+      "f1": 0.95,
+      "rouge_l": 0.9362,
+      "bertscore": 0.9812
+    },
+    {
+      "query_id": 1,
+      "query": "why did rachel carson write an obligation to endure",
+      "em": 0.0,
+      "f1": 0.3385,
+      "rouge_l": 0.3099,
+      "bertscore": 0.8436
+    },
+    {
+      "query_id": 2,
+      "query": "symptoms of a dying mouse",
+      "em": 0.0,
+      "f1": 0.6333,
+      "rouge_l": 0.5846,
+      "bertscore": 0.9297
+    },
+    {
+      "query_id": 3,
+      "query": "average number of lightning strikes per day",
+      "em": 0.0,
+      "f1": 0.8889,
+      "rouge_l": 0.8889,
+      "bertscore": 0.9283
+    },
+    {
+      "query_id": 4,
+      "query": "can you burn your lawn with fertilizer",
+      "em": 0.0,
+      "f1": 0.4286,
+      "rouge_l": 0.2857,
+      "bertscore": 0.8812
+    },
+    {
+      "query_id": 5,
+      "query": "goch meaning",
+      "em": 0.0,
+      "f1": 0.2308,
+      "rouge_l": 0.1935,
+      "bertscore": 0.7898
+    },
+    {
+      "query_id": 6,
+      "query": "symptoms of a gastric ulcer in women",
+      "em": 0.0,
+      "f1": 0.5333,
+      "rouge_l": 0.2424,
+      "bertscore": 0.8381
+    },
+    {
+      "query_id": 7,
+      "query": "how often can ativan be taken",
+      "em": 0.0,
+      "f1": 0.8,
+      "rouge_l": 0.7857,
+      "bertscore": 0.926
+    },
+    {
+      "query_id": 8,
+      "query": "how many years did william bradford serve as governor of plymouth colony?",
+      "em": 0.0,
+      "f1": 0.72,
+      "rouge_l": 0.48,
+      "bertscore": 0.8749
+    },
+    {
+      "query_id": 9,
+      "query": "albany mn population",
+      "em": 0.0,
+      "f1": 0.5714,
+      "rouge_l": 0.4167,
+      "bertscore": 0.8558
+    },
+    {
+      "query_id": 10,
+      "query": "define preventive",
+      "em": 0.0,
+      "f1": 0.6667,
+      "rouge_l": 0.6923,
+      "bertscore": 0.915
+    },
+    {
+      "query_id": 11,
+      "query": "causes of achalasia",
+      "em": 0.0,
+      "f1": 0.4828,
+      "rouge_l": 0.5,
+      "bertscore": 0.8497
+    },
+    {
+      "query_id": 12,
+      "query": "current weather in volcano, ca",
+      "em": 0.0,
+      "f1": 0.1846,
+      "rouge_l": 0.2,
+      "bertscore": 0.7826
+    },
+    {
+      "query_id": 13,
+      "query": "how many days after ovulation can i tell i'm pregnant",
+      "em": 0.0,
+      "f1": 0.1333,
+      "rouge_l": 0.1311,
+      "bertscore": 0.687
+    },
+    {
+      "query_id": 14,
+      "query": "how much are postage stamps right now",
+      "em": 1.0,
+      "f1": 1.0,
+      "rouge_l": 1.0,
+      "bertscore": 1.0
+    },
+    {
+      "query_id": 15,
+      "query": "color overlay photoshop",
+      "em": 0.0,
+      "f1": 0.507,
+      "rouge_l": 0.4304,
+      "bertscore": 0.8322
+    },
+    {
+      "query_id": 16,
+      "query": "symptoms of air pollution exposure",
+      "em": 0.0,
+      "f1": 0.9459,
+      "rouge_l": 0.9367,
+      "bertscore": 0.9521
+    },
+    {
+      "query_id": 17,
+      "query": "average temperature cardiff wales",
+      "em": 0.0,
+      "f1": 0.125,
+      "rouge_l": 0.1176,
+      "bertscore": 0.5893
+    },
+    {
+      "query_id": 18,
+      "query": "highest paying subspecialty in orthopedics",
+      "em": 0.0,
+      "f1": 0.5217,
+      "rouge_l": 0.5385,
+      "bertscore": 0.9068
+    },
+    {
+      "query_id": 19,
+      "query": "____________________ is considered the father of modern medicine.",
+      "em": 1.0,
+      "f1": 1.0,
+      "rouge_l": 1.0,
+      "bertscore": 1.0
+    },
+    {
+      "query_id": 20,
+      "query": "does xpress bet charge to deposit money in your account",
+      "em": 0.0,
+      "f1": 0.0,
+      "rouge_l": 0.0,
+      "bertscore": 0.6074
+    },
+    {
+      "query_id": 21,
+      "query": "how far is faribault from winona?",
+      "em": 0.0,
+      "f1": 0.6667,
+      "rouge_l": 0.4211,
+      "bertscore": 0.8345
+    },
+    {
+      "query_id": 22,
+      "query": "how many days is an appraisal good for a fannie loan",
+      "em": 0.0,
+      "f1": 0.4667,
+      "rouge_l": 0.5789,
+      "bertscore": 0.909
+    },
+    {
+      "query_id": 23,
+      "query": "dynamics crm outlook synchronization process",
+      "em": 0.0,
+      "f1": 0.6316,
+      "rouge_l": 0.6512,
+      "bertscore": 0.9016
+    },
+    {
+      "query_id": 24,
+      "query": "symptoms of an intolerance to barley",
+      "em": 0.0,
+      "f1": 0.8571,
+      "rouge_l": 0.8846,
+      "bertscore": 0.9799
+    },
+    {
+      "query_id": 25,
+      "query": "how long to recover from wisdom teeth removal",
+      "em": 0.0,
+      "f1": 0.4091,
+      "rouge_l": 0.3913,
+      "bertscore": 0.8686
+    },
+    {
+      "query_id": 26,
+      "query": "average pharmacy tech salary",
+      "em": 0.0,
+      "f1": 0.1905,
+      "rouge_l": 0.25,
+      "bertscore": 0.8682
+    },
+    {
+      "query_id": 27,
+      "query": "benefits of lymphatic drainage facial",
+      "em": 0.0,
+      "f1": 0.6154,
+      "rouge_l": 0.6136,
+      "bertscore": 0.9042
+    },
+    {
+      "query_id": 28,
+      "query": "symptoms of an uti sensation",
+      "em": 0.0,
+      "f1": 0.8182,
+      "rouge_l": 0.7755,
+      "bertscore": 0.9504
+    },
+    {
+      "query_id": 29,
+      "query": "english is the official state language in some states like california",
+      "em": 0.0,
+      "f1": 0.0,
+      "rouge_l": 0.0,
+      "bertscore": 0.5836
+    },
+    {
+      "query_id": 30,
+      "query": "how long is a voe valid",
+      "em": 0.0,
+      "f1": 0.85,
+      "rouge_l": 0.8696,
+      "bertscore": 0.9643
+    },
+    {
+      "query_id": 31,
+      "query": "how many carbohydrates in asparagus",
+      "em": 0.0,
+      "f1": 0.4706,
+      "rouge_l": 0.4706,
+      "bertscore": 0.8966
+    },
+    {
+      "query_id": 32,
+      "query": "different types of memory of a computer",
+      "em": 0.0,
+      "f1": 0.3889,
+      "rouge_l": 0.3636,
+      "bertscore": 0.8563
+    },
+    {
+      "query_id": 33,
+      "query": "how many calories in average apple",
+      "em": 0.0,
+      "f1": 0.6667,
+      "rouge_l": 0.7143,
+      "bertscore": 0.9553
+    },
+    {
+      "query_id": 34,
+      "query": "how much would graduate marketers make?",
+      "em": 0.0,
+      "f1": 0.2182,
+      "rouge_l": 0.2105,
+      "bertscore": 0.7637
+    },
+    {
+      "query_id": 35,
+      "query": "can you set google chrome as your default web browser",
+      "em": 0.0,
+      "f1": 0.4528,
+      "rouge_l": 0.4483,
+      "bertscore": 0.844
+    },
+    {
+      "query_id": 36,
+      "query": "how much fat is in a bubba burger",
+      "em": 0.0,
+      "f1": 0.2388,
+      "rouge_l": 0.1972,
+      "bertscore": 0.7683
+    },
+    {
+      "query_id": 37,
+      "query": "how much is a cost to run disneyland",
+      "em": 0.0,
+      "f1": 0.5263,
+      "rouge_l": 0.3,
+      "bertscore": 0.8179
+    },
+    {
+      "query_id": 38,
+      "query": "how long should a central air conditioner last",
+      "em": 0.0,
+      "f1": 0.6429,
+      "rouge_l": 0.6667,
+      "bertscore": 0.9178
+    },
+    {
+      "query_id": 39,
+      "query": "botulinum definition",
+      "em": 0.0,
+      "f1": 0.8667,
+      "rouge_l": 0.8,
+      "bertscore": 0.931
+    },
+    {
+      "query_id": 40,
+      "query": "can thinning vocal cords cause hoarseness",
+      "em": 0.0,
+      "f1": 0.1639,
+      "rouge_l": 0.1515,
+      "bertscore": 0.8187
+    },
+    {
+      "query_id": 41,
+      "query": "can lorazepam cause tinnitus",
+      "em": 0.0,
+      "f1": 0.32,
+      "rouge_l": 0.2857,
+      "bertscore": 0.8722
+    },
+    {
+      "query_id": 42,
+      "query": "how many minutes a pound should you roast a chicken",
+      "em": 0.0,
+      "f1": 0.75,
+      "rouge_l": 0.4444,
+      "bertscore": 0.8898
+    },
+    {
+      "query_id": 43,
+      "query": "can h. pylori cause vomiting",
+      "em": 1.0,
+      "f1": 1.0,
+      "rouge_l": 1.0,
+      "bertscore": 1.0
+    },
+    {
+      "query_id": 44,
+      "query": "animal rescue league hours",
+      "em": 0.0,
+      "f1": 0.8276,
+      "rouge_l": 0.8333,
+      "bertscore": 0.9173
+    },
+    {
+      "query_id": 45,
+      "query": "do physicians pay for insurance from their salaries?",
+      "em": 0.0,
+      "f1": 0.5424,
+      "rouge_l": 0.5,
+      "bertscore": 0.8925
+    },
+    {
+      "query_id": 46,
+      "query": "symptoms of cannabinoid hyperemesis syndrome",
+      "em": 0.0,
+      "f1": 0.4348,
+      "rouge_l": 0.32,
+      "bertscore": 0.8747
+    },
+    {
+      "query_id": 47,
+      "query": "coffee bean stock price",
+      "em": 0.0,
+      "f1": 0.2424,
+      "rouge_l": 0.2353,
+      "bertscore": 0.7841
+    },
+    {
+      "query_id": 48,
+      "query": "complex variable functions",
+      "em": 0.0,
+      "f1": 0.64,
+      "rouge_l": 0.6182,
+      "bertscore": 0.8939
+    },
+    {
+      "query_id": 49,
+      "query": "ellianna name meaning",
+      "em": 0.0,
+      "f1": 0.6923,
+      "rouge_l": 0.5806,
+      "bertscore": 0.8745
+    }
+  ]
+}
